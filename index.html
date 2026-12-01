@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Sweet Cheeks Ice Cream Bar | Soft Opening Weekend</title>
+  <title>Sweet Cheeks Ice Cream Bar | Old Town Beaverton</title>
 
   <link rel="icon" type="image/png" href="favicon.png?v=1">
 
@@ -33,7 +33,7 @@
 >
   <meta
     name="description"
-    content="Join Sweet Cheeks Ice Cream Bar for our soft opening November 28 and 29, 2026, noon to 9 p.m. both days. Scoops, specialty drinks, and more in Old Town Beaverton."
+    content="Sweet Cheeks Ice Cream Bar is open in Old Town Beaverton. Winter hours: Thursday and Sunday noon to 9 p.m., Friday and Saturday noon to 10 p.m. Scoops, specialty drinks, and more."
   >
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,7 +44,7 @@
   >
  <link rel="stylesheet" href="style.css?v=2">
 
-  <!-- Additional styles for the soft-opening announcement. -->
+  <!-- Additional styles for the hours and soft-opening note. -->
   <style>
     .hero .logo {
       display: block;
@@ -67,27 +67,52 @@
       border-radius: 20px;
     }
 
-    .opening-days {
-      margin: 0 0 0.25rem;
-      font-size: 1.25rem;
-      font-weight: 700;
-    }
-
-    .opening-dates {
-      margin: 0;
-      font-size: 1.1rem;
-    }
-
-    .opening-hours {
-      margin: 0.75rem 0 0.25rem;
+    .opening-details h2 {
+      margin: 0 0 0.75rem;
       color: var(--teal);
-      font-size: clamp(1.8rem, 6vw, 2.5rem);
-      font-weight: 700;
+      font-size: clamp(1.5rem, 5vw, 2rem);
       line-height: 1.2;
     }
 
-    .opening-both-days {
+    .hours-list {
       margin: 0;
+      text-align: left;
+    }
+
+    .hours-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.4rem 0;
+      border-bottom: 1px dashed var(--coral);
+    }
+
+    .hours-row:last-child {
+      border-bottom: 0;
+    }
+
+    .hours-row dt {
+      font-weight: 700;
+    }
+
+    .hours-row dd {
+      margin: 0;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hours-row.closed dd {
+      opacity: 0.7;
+    }
+
+    .hours-note {
+      margin: 1rem 0 0;
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .hours-note a {
+      color: var(--teal);
       font-weight: 700;
     }
 
@@ -159,7 +184,7 @@
   </header>
 
   <main>
-    <!-- HERO / SOFT OPENING -->
+    <!-- HERO / WINTER HOURS -->
     <section class="hero" aria-labelledby="opening-heading">
       <div class="wrap hero-inner">
         <div class="logobox">
@@ -170,20 +195,32 @@
           >
         </div>
 
-        <h1 id="opening-heading">Soft Opening This Weekend!</h1>
+        <h1 id="opening-heading">We&rsquo;re Open!</h1>
 
         <p class="hero-sub">
           Come say hello at your new modern-day soda fountain in
           Old Town Beaverton. Scoops, specialty drinks, &amp; more!
         </p>
 
-        <!-- Soft-opening hours only, not regular weekly hours. -->
-        <div class="opening-details">
-          <p class="opening-days">Saturday &amp; Sunday</p>
-          <p class="opening-dates">November 28 &amp; 29, 2026</p>
-          <p class="opening-hours">Noon&ndash;9 p.m.</p>
-          <p class="opening-both-days">Both days!</p>
-        </div>
+        <!-- EDIT HOURS: Winter hours, from the TIPS design in Canva. -->
+        <section class="opening-details" aria-labelledby="hours-heading">
+          <h2 id="hours-heading">Winter Hours</h2>
+          <dl class="hours-list">
+            <div class="hours-row closed"><dt>Monday</dt><dd>Closed</dd></div>
+            <div class="hours-row closed"><dt>Tuesday</dt><dd>Closed</dd></div>
+            <div class="hours-row closed"><dt>Wednesday</dt><dd>Closed</dd></div>
+            <div class="hours-row"><dt>Thursday</dt><dd>12&ndash;9 p.m.</dd></div>
+            <div class="hours-row"><dt>Friday</dt><dd>12&ndash;10 p.m.</dd></div>
+            <div class="hours-row"><dt>Saturday</dt><dd>12&ndash;10 p.m.</dd></div>
+            <div class="hours-row"><dt>Sunday</dt><dd>12&ndash;9 p.m.</dd></div>
+          </dl>
+          <p class="hours-note">
+            Hours may change. Follow us on Instagram at
+            <a href="https://instagram.com/sweetcheeksicecreambar" target="_blank" rel="noopener">@sweetcheeksicecreambar</a>
+            for the latest updates.
+          </p>
+        </section>
+        <!-- END EDIT HOURS -->
 
         <p class="hero-sub">
           12400 SW First St<br>
@@ -203,10 +240,11 @@
           class="soft-opening-note"
           aria-labelledby="soft-opening-heading"
         >
-          <h2 id="soft-opening-heading">What's a soft opening?</h2>
+          <h2 id="soft-opening-heading">Soft opening through the winter</h2>
 
           <p>
-            Think of it as our first scoop! We're welcoming you in while
+            We're staying in our soft opening stage through the winter!
+            We're welcoming you in while
             our team practices, fine-tunes the details, and finds our
             groove. Things may take a little longer, and we appreciate
             your patience as we get started.

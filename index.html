@@ -67,6 +67,24 @@
       border-radius: 20px;
     }
 
+    .hours-title {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .hours-mascot {
+      flex: 0 0 auto;
+      width: clamp(72px, 20vw, 110px);
+      height: auto;
+    }
+
+    .hours-title h2 {
+      margin-bottom: 0 !important;
+    }
+
     .opening-details h2 {
       margin: 0 0 0.75rem;
       color: var(--teal);
@@ -204,7 +222,10 @@
 
         <!-- EDIT HOURS: Winter hours, from the TIPS design in Canva. -->
         <section class="opening-details" aria-labelledby="hours-heading">
-          <h2 id="hours-heading">Winter Hours</h2>
+          <div class="hours-title">
+            <img class="hours-mascot" src="santa-wink.png" alt="" width="360" height="360">
+            <h2 id="hours-heading">Winter Hours</h2>
+          </div>
           <dl class="hours-list">
             <div class="hours-row closed"><dt>Monday</dt><dd>Closed</dd></div>
             <div class="hours-row closed"><dt>Tuesday</dt><dd>Closed</dd></div>

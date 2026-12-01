@@ -16,7 +16,8 @@
     No changes to style.css are required.
 
     TO UPDATE THE MENU:
-    1. Search for EDIT PRICES, EDIT FLAVORS, EDIT HOUSE SODAS, or EDIT SPECIALTY DRINKS.
+    1. Search for EDIT PRICES, EDIT FLAVORS, EDIT HOUSE SODAS, EDIT SPECIALTY DRINKS,
+       EDIT SIGNATURE SUNDAES, or EDIT SIGNATURE BARS.
     2. Edit the text between the HTML tags. Copy a complete <li> to add a flavor.
     3. Change BOTH dates in the EDIT UPDATED DATE area after updating availability.
     4. Write &amp; instead of & in HTML text.
@@ -86,6 +87,12 @@
     .menu-page .price-row dd { margin: 0; flex-shrink: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
     .menu-page .standalone-items { margin-top: 1.5rem; }
     .menu-page .standalone-items dt { font-weight: 700; }
+    .menu-page .signature-items { margin-top: 1rem; padding: 0.9rem 1rem; border-radius: 14px; background: var(--coral-tint, #FBE0D8); }
+    .menu-page .signature-label { margin: 0 0 0.5rem; color: var(--teal, #066A5B); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+    .menu-page .signature-list { list-style: none; margin: 0; padding: 0; }
+    .menu-page .signature-list li + li { margin-top: 0.6rem; }
+    .menu-page .signature-list strong { display: block; }
+    .menu-page .signature-list span { display: block; font-size: 0.95rem; line-height: 1.45; }
     .menu-page .drink-prices { grid-column: 1 / -1; background: var(--coral-tint, #FBE0D8); border-color: transparent; }
     .menu-page .drink-price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
     .menu-page .drink-prices .price-row { border-color: #C9A79A; }
@@ -228,8 +235,28 @@
               <div class="price-row"><dt>Small</dt><dd>$7</dd></div>
               <div class="price-row"><dt>Large</dt><dd>$9</dd></div>
             </dl>
+            <div class="signature-items">
+              <p class="signature-label">Signature Sundaes</p>
+              <!-- EDIT SIGNATURE SUNDAES: Each <li> has the name in <strong> and what's in it in <span>. -->
+              <ul class="signature-list">
+                <li><strong>Life's a Peach</strong><span>Vanilla Ice Cream, Peach Topping, Shortbread Crumbles, Caramel Drizzle</span></li>
+                <li><strong>Strawberry Churro Crunch</strong><span>Honey Churro Ice Cream, Strawberry Topping, Waffle Cone Crumbles</span></li>
+              </ul>
+              <!-- END EDIT SIGNATURE SUNDAES -->
+            </div>
             <dl class="price-list standalone-items">
               <div class="price-row"><dt>Hand-Dipped Bar</dt><dd>$6</dd></div>
+            </dl>
+            <div class="signature-items">
+              <p class="signature-label">Signature Bars</p>
+              <!-- EDIT SIGNATURE BARS: Each <li> has the name in <strong> and what's in it in <span>. -->
+              <ul class="signature-list">
+                <li><strong>Just Peachy</strong><span>White Chocolate, Freeze dried peaches</span></li>
+                <li><strong>Rocky Road</strong><span>Chocolate, nut mix, marshmallows</span></li>
+              </ul>
+              <!-- END EDIT SIGNATURE BARS -->
+            </div>
+            <dl class="price-list standalone-items">
               <div class="price-row"><dt>Shake</dt><dd>$10</dd></div>
             </dl>
           </div>

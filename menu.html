@@ -102,6 +102,8 @@
     .menu-page .flavors-section { background: var(--teal, #066A5B); color: #fff; }
     .menu-page .flavors-section .section-label { color: #fff; }
     .menu-page .updated-date { display: inline-block; margin-top: 1rem; padding: 0.35rem 0.8rem; border-radius: 999px; background: var(--cream, #FFF6EE); color: var(--teal, #066A5B); font-size: 0.9rem; font-weight: 700; }
+    .menu-page .allergen-link { margin-top: 1.75rem; text-align: center; }
+    .menu-page .allergen-link p { margin: 0.75rem auto 0; max-width: 32rem; font-size: 0.9rem; }
     .menu-page .flavor-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
     .menu-page .flavor-card { color: var(--cocoa, #12332C); background: var(--cream, #FFFFFF); border: 0; }
     .menu-page .flavor-card:first-child { grid-row: span 2; }
@@ -291,7 +293,7 @@
           <h2 id="flavors-title">Current Flavors</h2>
           <p>Flavors rotate and may sell out throughout the day.</p>
           <!-- EDIT UPDATED DATE: Keep the visible date and datetime value in sync. -->
-          <span class="updated-date">Last updated: <time datetime="2026-12-02">December 2, 2026</time></span>
+          <span class="updated-date">Last updated: <time datetime="2026-12-04">December 4, 2026</time></span>
         </div>
 
         <!-- EDIT FLAVORS: Add or remove complete <li> lines within each list. -->
@@ -329,10 +331,16 @@
               <li>California Pistachio</li>
               <li>Lemon Sorbetto</li>
               <li>Grapefruit &amp; Campari</li>
+              <li>Marionberry</li>
             </ul>
           </article>
         </div>
         <!-- END EDIT FLAVORS -->
+
+        <div class="allergen-link">
+          <a class="button button-primary" href="allergen-guide.pdf" target="_blank" rel="noopener">View Allergen Guide (PDF)</a>
+          <p>Milk, wheat, peanuts, tree nuts, eggs &amp; soy for every flavor we&rsquo;re scooping. Have an allergy? Please let our crew know before you order.</p>
+        </div>
       </div>
     </section>
 

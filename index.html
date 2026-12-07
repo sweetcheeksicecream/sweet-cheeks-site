@@ -123,6 +123,26 @@
       opacity: 0.7;
     }
 
+    .closure-notice {
+      margin: 0 0 1rem;
+      padding: 0.75rem 1rem;
+      border-radius: 14px;
+      background: var(--coral-tint, #FBE0D8);
+      font-size: 0.95rem;
+      line-height: 1.5;
+    }
+
+    .closure-notice strong {
+      display: block;
+      color: var(--teal);
+      font-size: 1.05rem;
+    }
+
+    .closure-notice a {
+      color: var(--teal);
+      font-weight: 700;
+    }
+
     .hours-note {
       margin: 1rem 0 0;
       font-size: 0.95rem;
@@ -226,6 +246,14 @@
             <img class="hours-mascot" src="santa-wink.png" alt="" width="360" height="360">
             <h2 id="hours-heading">Winter Hours</h2>
           </div>
+          <!-- CLOSURE NOTICE: hides itself automatically on the date in data-hide-on. -->
+          <p class="closure-notice" data-hide-on="2026-12-11">
+            <strong>Closed Thursday, Dec. 10</strong>
+            Our kids are hitting the stage in <em>Newsies JR.</em>, so we're
+            taking the night off to cheer them on. We'll be back scooping Friday!
+            Proud sponsor &mdash;
+            <a href="newsies-jr-flyer.pdf" target="_blank" rel="noopener">see the show flyer</a>.
+          </p>
           <dl class="hours-list">
             <div class="hours-row closed"><dt>Monday</dt><dd>Closed</dd></div>
             <div class="hours-row closed"><dt>Tuesday</dt><dd>Closed</dd></div>
@@ -391,6 +419,12 @@
 
   <!-- EXISTING MAILING-LIST CONNECTION -->
   <script>
+    // Hide dated notices once their date arrives (visitor's local time).
+    document.querySelectorAll('[data-hide-on]').forEach((el) => {
+      const [y, m, d] = el.dataset.hideOn.split('-').map(Number);
+      if (new Date() >= new Date(y, m - 1, d)) el.hidden = true;
+    });
+
     document.getElementById('year').textContent =
       new Date().getFullYear();
 

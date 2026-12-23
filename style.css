@@ -441,3 +441,68 @@ h1, h2 {
 }
 
 
+
+
+/* Site navigation (shared by every page) */
+.site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: #fff;
+  border-bottom: 1px solid #E7CEC1;
+  font-family: 'Glacial Indifference', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+.site-nav-inner {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0.6rem 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.site-nav-logo { display: flex; flex: 0 0 auto; }
+.site-nav-logo img { height: 44px; width: auto; display: block; }
+.site-nav-menu { margin-left: auto; }
+.site-nav-menu ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 0.35rem; }
+.site-nav-menu a {
+  display: block;
+  padding: 0.45rem 0.8rem;
+  color: var(--teal);
+  font-weight: 700;
+  font-size: 1.05rem;
+  text-decoration: none;
+  border-bottom: 3px solid transparent;
+}
+.site-nav-menu a:hover { border-bottom-color: var(--coral-tint); }
+.site-nav-menu a[aria-current="page"] { border-bottom-color: var(--coral); }
+.site-nav-menu a:focus-visible, .site-nav-ig:focus-visible { outline: 2px solid var(--teal); outline-offset: 2px; }
+.site-nav-ig {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  flex: 0 0 auto;
+  padding: 0.45rem 0.9rem;
+  border: 2px solid var(--coral);
+  border-radius: 999px;
+  color: var(--cocoa);
+  font-size: 0.85rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+.site-nav-ig:hover { background: var(--coral-tint); }
+.site-nav-ig svg { width: 18px; height: 18px; flex: 0 0 18px; }
+@media (max-width: 860px) {
+  .site-nav-ig span { display: none; }
+  .site-nav-ig { padding: 0.45rem; }
+}
+@media (max-width: 560px) {
+  .site-nav-inner { padding: 0.5rem 1rem; gap: 0.5rem; flex-wrap: wrap; }
+  .site-nav-logo img { height: 34px; }
+  .site-nav-ig { margin-left: auto; }
+  .site-nav-menu { order: 3; flex: 1 0 100%; margin-left: 0; }
+  .site-nav-menu ul { justify-content: center; gap: 0.25rem; }
+  .site-nav-menu a { padding: 0.3rem 0.85rem; font-size: 1rem; }
+}
+@media print {
+  .site-nav { display: none; }
+}

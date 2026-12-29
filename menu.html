@@ -17,7 +17,7 @@
 
     TO UPDATE THE MENU:
     1. Search for EDIT PRICES, EDIT FLAVORS, EDIT HOUSE SODAS, EDIT SPECIALTY DRINKS,
-       EDIT SIGNATURE SUNDAES, or EDIT SIGNATURE BARS.
+       EDIT SIGNATURE SUNDAES, EDIT SIGNATURE BARS, or EDIT TOPPINGS.
     2. Edit the text between the HTML tags. Copy a complete <li> to add a flavor.
     3. Change BOTH dates in the EDIT UPDATED DATE area after updating availability.
     4. Write &amp; instead of & in HTML text.
@@ -93,6 +93,9 @@
     .menu-page .signature-list li + li { margin-top: 0.6rem; }
     .menu-page .signature-list strong { display: block; }
     .menu-page .signature-list span { display: block; font-size: 0.95rem; line-height: 1.45; }
+    .menu-page .topping-card { grid-column: 1 / -1; }
+    .menu-page .topping-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.65rem; list-style: none; padding: 0; margin: 0; }
+    .menu-page .topping-list li { padding: 0.65rem 1rem; border-radius: 12px; background: var(--coral-tint, #FBE0D8); font-weight: 700; }
     .menu-page .drink-prices { grid-column: 1 / -1; background: var(--coral-tint, #FBE0D8); border-color: transparent; }
     .menu-page .drink-price-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
     .menu-page .drink-prices .price-row { border-color: #C9A79A; }
@@ -148,12 +151,15 @@
       .menu-page .menu-card { padding: 1.35rem; }
       .menu-page .soda-panel { gap: 1.5rem; }
       .menu-page .soda-list li { padding: 0.7rem 0.85rem; }
+      .menu-page .topping-list { grid-template-columns: 1fr 1fr; }
+      .menu-page .topping-list li { padding: 0.6rem 0.75rem; }
       .menu-page .menu-jump-links { gap: 0.5rem; }
       .menu-page .menu-jump-links a { padding: 0.6rem 0.9rem; font-size: 0.95rem; }
     }
     @media (max-width: 360px) {
       .menu-page .menu-wrap { padding: 0 1rem; }
       .menu-page .soda-list { grid-template-columns: 1fr; }
+      .menu-page .topping-list { grid-template-columns: 1fr; }
       .menu-page .social-pill { font-size: 0.8rem; padding: 0.5rem 0.75rem; }
     }
     @media print {
@@ -164,7 +170,7 @@
       .menu-page .menu-hero h1 { font-size: 22pt; }
       .menu-page .menu-hero .menu-intro { margin-bottom: 0; }
       .menu-page .section-label { display: none; }
-      .menu-page .menu-card, .menu-page .soda-list li { background: #fff; color: #000; border: 1px solid #bbb; break-inside: avoid; }
+      .menu-page .menu-card, .menu-page .soda-list li, .menu-page .topping-list li { background: #fff; color: #000; border: 1px solid #bbb; break-inside: avoid; }
       .menu-page h2, .menu-page h3 { break-after: avoid; }
     }
   </style>
@@ -259,6 +265,25 @@
             <dl class="price-list standalone-items">
               <div class="price-row"><dt>Shake</dt><dd>$10</dd></div>
             </dl>
+          </div>
+          <div class="menu-card topping-card">
+            <h3>Current Toppings</h3>
+            <p>Pick one for your sundae or hand-dipped bar.</p>
+            <!-- EDIT TOPPINGS: One <li> per topping. -->
+            <ul class="topping-list">
+              <li>Marshmallows (V)</li>
+              <li>Freeze Dried Peaches</li>
+              <li>Freeze Dried Strawberries</li>
+              <li>Shortbread Crumbles</li>
+              <li>Chocolate Sprinkles (V)</li>
+              <li>Mixed Nuts</li>
+              <li>Freeze Dried Raspberries</li>
+              <li>Oreo Crumbles (V)</li>
+              <li>Rainbow Sprinkles (V)</li>
+              <li>Waffle Cone Crumbles</li>
+              <li>Candy Cane Pieces</li>
+            </ul>
+            <!-- END EDIT TOPPINGS -->
           </div>
           <div class="menu-card drink-prices">
             <div class="drink-price-grid">
